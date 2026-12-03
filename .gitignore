@@ -1,0 +1,19 @@
+# Full-resolution third-party reference art is not committed
+refs/qwen_fullbody.jpg
+refs/qwen_4k_fan.png
+refs/fullbody_view.jpg
+refs/file_refs.json
+
+# Temporary Flova upload / verification artifacts
+raw/base_watermark.png
+raw/base_watermark_view.png
+raw/base_large_view.png
+raw/probe/
+raw/done9_sheet.png
+
+# Python
+__pycache__/
+*.pyc
+
+# OS
+.DS_Store

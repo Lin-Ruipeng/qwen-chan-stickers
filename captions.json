@@ -1,0 +1,86 @@
+[
+  {
+    "id": "01",
+    "file": "01_hello.png",
+    "caption": "你好呀～",
+    "action": "挥手，微笑，折扇收起",
+    "resource_id": "c2630cd2c6a847018132071668a221a0"
+  },
+  {
+    "id": "02",
+    "file": "02_roger.png",
+    "caption": "收到！",
+    "action": "右手比OK，认真点头",
+    "resource_id": "e8397356785e4c80bbb458d5fd0316e6"
+  },
+  {
+    "id": "03",
+    "file": "03_nice.png",
+    "caption": "干得漂亮",
+    "action": "竖大拇指，得意",
+    "resource_id": "62f2f5415adf4a12b5b573ee7a642c60"
+  },
+  {
+    "id": "04",
+    "file": "04_speechless.png",
+    "caption": "无语",
+    "action": "半月眼，手扶帽檐，无语",
+    "resource_id": "08e4db25a7274d25bbe9e7d65b1f433f"
+  },
+  {
+    "id": "05",
+    "file": "05_humph.png",
+    "caption": "哼！",
+    "action": "鼓脸抱胸，扭头",
+    "resource_id": "afc66a0275f14ee2bba48414c9e7f330"
+  },
+  {
+    "id": "06",
+    "file": "06_cry.png",
+    "caption": "呜呜",
+    "action": "泪眼，折扇挡半张脸",
+    "resource_id": "265badac219c49fc81a263ebe9d64c20"
+  },
+  {
+    "id": "07",
+    "file": "07_eh.png",
+    "caption": "诶？",
+    "action": "歪头，头顶问号，锦囊举起",
+    "resource_id": "087e1ceeff3541f2b3b862f00777803e"
+  },
+  {
+    "id": "08",
+    "file": "08_online.png",
+    "caption": "在吗？",
+    "action": "探身向前，轻敲空气",
+    "resource_id": "944d08be99f342c38b6cda9a7c7129ab"
+  },
+  {
+    "id": "09",
+    "file": "09_slack.png",
+    "caption": "摸鱼中",
+    "action": "趴姿，头顶小鱼，慵懒",
+    "resource_id": "1159051f7fc74cafad68bc5ec0d89e32"
+  },
+  {
+    "id": "10",
+    "file": "10_milktea.png",
+    "caption": "请你喝奶茶",
+    "action": "双手捧奶茶，开心",
+    "resource_id": "0d14fea33f44437bb5e3467c7e08ec5b"
+  },
+  {
+    "id": "11",
+    "file": "11_goodnight.png",
+    "caption": "晚安",
+    "action": "揉眼，月亮符号，困倦",
+    "resource_id": "54dabcce53104e79aee5cb5c10d4b164"
+  },
+  {
+    "id": "12",
+    "file": "12_ojousama.png",
+    "caption": "大小姐驾到",
+    "action": "折扇展开，叉腰，气场全开",
+    "resource_id": "32f26c957dfe4e45b4e83b5328abdb84"
+  }
+]

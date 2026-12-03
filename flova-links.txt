@@ -1,0 +1,52 @@
+千问娘 · 大小姐日常 表情包 — Flova 资源链接
+角色形象 © ZipZipPipe（胖次狐）· 个人非商业二创
+说明：large 为平台提供的 600px 无水印预览；watermark 为 1024px 带 Flova 水印原图。本地成品由 large 干净图后期处理，240/512 为表情实际使用尺寸。
+注意：以下签名链接约 30 天后过期；长期复现请使用 resource ID，或按 README 重新上传参考图生成。
+
+01 你好呀～  resource=c2630cd2c6a847018132071668a221a0
+clean: https://cdn-ap.flova.tv/images/creation_brand-v1/8bd57d44375dc460aa007b043dae60c238dd7cab47b74054968a6c5b47f630f2_large.webp?auth_key=1798877816-0-0-2e345d552de8e4a17c8bf3eaa89e1d9a
+water: https://cdn-ap.flova.tv/images/creation_brand-v1/8bd57d44375dc460aa007b043dae60c238dd7cab47b74054968a6c5b47f630f2_watermark.png?auth_key=1798877816-0-0-f7a2039b211bca3d8632f76aac72e2ef
+
+02 收到！  resource=e8397356785e4c80bbb458d5fd0316e6
+clean: https://cdn-ap.flova.tv/images/creation_brand-v1/f04cb0d788f6c72f7c3a7e7c3e545ea4d197286137f746d5c78d79003b2f49a3_large.webp?auth_key=1798878334-0-0-aa7412cccb5287381911cc050c2585fd
+water: https://cdn-ap.flova.tv/images/creation_brand-v1/f04cb0d788f6c72f7c3a7e7c3e545ea4d197286137f746d5c78d79003b2f49a3_watermark.png?auth_key=1798878334-0-0-1d7f08b5fed4d0b80ddb3467d2d2dc22
+
+03 干得漂亮  resource=62f2f5415adf4a12b5b573ee7a642c60
+clean: https://cdn-ap.flova.tv/images/creation_brand-v1/5baa927a1824407eb93fdb7aca6120cbb96453a71dbb00b9364f8a18612925c5_large.webp?auth_key=1798878642-0-0-15a594adb550136d011c05ffa7474a09
+water: https://cdn-ap.flova.tv/images/creation_brand-v1/5baa927a1824407eb93fdb7aca6120cbb96453a71dbb00b9364f8a18612925c5_watermark.png?auth_key=1798878642-0-0-ecf63afee638b2fd688440f6e92d48c2
+
+04 无语  resource=08e4db25a7274d25bbe9e7d65b1f433f
+clean: https://cdn-ap.flova.tv/images/creation_brand-v1/b9a034ee91d692d9d548e5df8a13e074c389f0efe28d2d5e80a15d3944edbd3a_large.webp?auth_key=1798877816-0-0-4fce24b4a57fbe4e3173437d80ea2686
+water: https://cdn-ap.flova.tv/images/creation_brand-v1/b9a034ee91d692d9d548e5df8a13e074c389f0efe28d2d5e80a15d3944edbd3a_watermark.png?auth_key=1798877816-0-0-62fca3ba07d920edbd4e438a3ff17b17
+
+05 哼！  resource=afc66a0275f14ee2bba48414c9e7f330
+clean: https://cdn-ap.flova.tv/images/creation_brand-v1/7f34a4dc77973034a523943a5a602296bf6fd865b0896942bf8b0aabb4f9169b_large.webp?auth_key=1798878642-0-0-8c1da4cee5441e63a2e6444b5c8ecb99
+water: https://cdn-ap.flova.tv/images/creation_brand-v1/7f34a4dc77973034a523943a5a602296bf6fd865b0896942bf8b0aabb4f9169b_watermark.png?auth_key=1798878642-0-0-7270fe82c0688c76058f3ce7813bc4d0
+
+06 呜呜  resource=265badac219c49fc81a263ebe9d64c20
+clean: https://cdn-ap.flova.tv/images/creation_brand-v1/7d2af3725489eb370fc18e811464a139a4a300600b7972d9a5262145de3ca970_large.webp?auth_key=1798877816-0-0-4104834ee4d9ea35a35b1f253abed185
+water: https://cdn-ap.flova.tv/images/creation_brand-v1/7d2af3725489eb370fc18e811464a139a4a300600b7972d9a5262145de3ca970_watermark.png?auth_key=1798877816-0-0-f489864cc9860ad341177d7f3a505198
+
+07 诶？  resource=087e1ceeff3541f2b3b862f00777803e
+clean: https://cdn-ap.flova.tv/images/creation_brand-v1/c509cff3c31a42889624fecbe624dc382da4f306377383a6b2c67986be289134_large.webp?auth_key=1798877816-0-0-dd73b1fd975e0acce29b8dfbb26d5078
+water: https://cdn-ap.flova.tv/images/creation_brand-v1/c509cff3c31a42889624fecbe624dc382da4f306377383a6b2c67986be289134_watermark.png?auth_key=1798877816-0-0-e1594cb141dc34733f63d7b3904884be
+
+08 在吗？  resource=944d08be99f342c38b6cda9a7c7129ab
+clean: https://cdn-ap.flova.tv/images/creation_brand-v1/f3b365369d54ec757b8fa4ae9b67793b647ee16776798146d2a9417ef0800a8d_large.webp?auth_key=1798878334-0-0-be08af7156c638ce3bff42e8ab109a84
+water: https://cdn-ap.flova.tv/images/creation_brand-v1/f3b365369d54ec757b8fa4ae9b67793b647ee16776798146d2a9417ef0800a8d_watermark.png?auth_key=1798878334-0-0-58ff374c36a05c5c51626b3997cd1eb7
+
+09 摸鱼中  resource=1159051f7fc74cafad68bc5ec0d89e32
+clean: https://cdn-ap.flova.tv/images/creation_brand-v1/7f656ea5649b0970c9a8bedcb2d9d88325c7bd35312b2996b581ef3b539b3340_large.webp?auth_key=1798878334-0-0-bca9ea90a4e9b6dc97b4acd6ac54d985
+water: https://cdn-ap.flova.tv/images/creation_brand-v1/7f656ea5649b0970c9a8bedcb2d9d88325c7bd35312b2996b581ef3b539b3340_watermark.png?auth_key=1798878334-0-0-dc121b55429db3638c950bf696af37fd
+
+10 请你喝奶茶  resource=0d14fea33f44437bb5e3467c7e08ec5b
+clean: https://cdn-ap.flova.tv/images/creation_brand-v1/3e7f0befaf3383cbf739341a2018254615509fd576e7e78e17af51e06e1adc5f_large.webp?auth_key=1798878334-0-0-c5b9f26d6dc35c22b2553c0c4cb87adf
+water: https://cdn-ap.flova.tv/images/creation_brand-v1/3e7f0befaf3383cbf739341a2018254615509fd576e7e78e17af51e06e1adc5f_watermark.png?auth_key=1798878334-0-0-79ca16f6dd140b6e5384ed2c6047e1a4
+
+11 晚安  resource=54dabcce53104e79aee5cb5c10d4b164
+clean: https://cdn-ap.flova.tv/images/creation_brand-v1/44f416fe594bd296575c30b3fd2568f241951386c1715f3405052d54dafeb0b4_large.webp?auth_key=1798878642-0-0-9281a8296ecd76a0cc59e262608f80c0
+water: https://cdn-ap.flova.tv/images/creation_brand-v1/44f416fe594bd296575c30b3fd2568f241951386c1715f3405052d54dafeb0b4_watermark.png?auth_key=1798878642-0-0-1590e2b6c4682ca92b91b5a4bdf2d0ac
+
+12 大小姐驾到  resource=32f26c957dfe4e45b4e83b5328abdb84
+clean: https://cdn-ap.flova.tv/images/creation_brand-v1/f59258c166e59e6dd9e57e6602fb3b8877db1754a43db95dad1549359d4c30c6_large.webp?auth_key=1798877816-0-0-60e05f330676fa7015546dcb9e0cf2b7
+water: https://cdn-ap.flova.tv/images/creation_brand-v1/f59258c166e59e6dd9e57e6602fb3b8877db1754a43db95dad1549359d4c30c6_watermark.png?auth_key=1798877816-0-0-86fbec02545cea1aee1dcf49b38795e7
